@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "react-wrr7-ts",
+  "compatibility_date": "2026-05-13",
+  "main": "./workers/app.ts",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./build/client"
+  },
+  "compatibility_flags": ["nodejs_compat"]
+}
