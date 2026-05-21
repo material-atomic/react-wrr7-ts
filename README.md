@@ -10,21 +10,35 @@ A minimal template for building SSR React applications with **React Router v7** 
 - [Cloudflare Workers](https://developers.cloudflare.com/workers/) via [`@cloudflare/vite-plugin`](https://www.npmjs.com/package/@cloudflare/vite-plugin) and [Wrangler](https://developers.cloudflare.com/workers/wrangler/)
 - [TypeScript](https://www.typescriptlang.org/) + [ESLint](https://eslint.org/)
 
-## Want Tailwind CSS?
+## Variants
 
-This branch (`main`) ships **without** any styling solution so you can pick your own. If you want a version with **Tailwind CSS v4** pre-configured, check out the `tailwindcss` branch:
+The template is published in three branches. Pick the one that matches what you need and clone only that branch:
+
+| Branch        | What's included                                                                 |
+| ------------- | ------------------------------------------------------------------------------- |
+| `main`        | Base stack only — no styling layer, bring your own                              |
+| `tailwindcss` | `main` + [Tailwind CSS v4](https://tailwindcss.com/) wired through `@tailwindcss/vite` |
+| `shadcn`      | `tailwindcss` + [shadcn/ui](https://ui.shadcn.com/) pre-configured (path aliases, base components) |
+
+### Clone
 
 ```bash
-git checkout tailwindcss
-```
+# Base
+git clone --single-branch --branch main https://github.com/material-atomic/react-wrr7-ts.git my-app
 
-That branch includes `tailwindcss`, `@tailwindcss/vite`, and the matching Vite plugin wiring — ready to drop in libraries like [shadcn/ui](https://ui.shadcn.com/).
+# With Tailwind CSS v4
+git clone --single-branch --branch tailwindcss https://github.com/material-atomic/react-wrr7-ts.git my-app
+
+# With Tailwind CSS v4 + shadcn/ui
+git clone --single-branch --branch shadcn https://github.com/material-atomic/react-wrr7-ts.git my-app
+```
 
 ## Quick start
 
 Requires Node.js 20+ and Yarn (or pnpm/npm).
 
 ```bash
+cd my-app
 yarn install
 yarn dev
 ```

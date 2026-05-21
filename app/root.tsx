@@ -1,4 +1,9 @@
-import { Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
+import { Links, Meta, Outlet, Scripts, ScrollRestoration, type LinksFunction } from "react-router";
+import indexStyle from "./index.css?url";
+
+export const links: LinksFunction = () => [
+  { rel: "stylesheet", href: indexStyle },
+];
 
 export default function Root() {
   return (

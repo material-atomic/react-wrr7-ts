@@ -13,9 +13,11 @@
     "deploy": "yarn build && wrangler deploy"
   },
   "dependencies": {
+    "@tailwindcss/vite": "^4.3.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
-    "react-router": "^7.15.1"
+    "react-router": "^7.15.1",
+    "tailwindcss": "^4.3.0"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.37.2",
